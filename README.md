@@ -132,6 +132,7 @@
 - [libevm/subway](https://github.com/libevm/subway) - Practical example of how to perform sandwich attacks on Ethereum.
 - [lsaether/bonding-curves](https://github.com/lsaether/bonding-curves) - Smart contracts for bonding curves (aka curve bonded tokens).
 - [m1guelpf/lil-web3](https://github.com/m1guelpf/lil-web3) - Simple, intentionally-limited versions of web3 protocols & apps.
+- [mr-mohamad-mr/web3-escrow-dapp](https://github.com/mr-mohamad-mr/web3-escrow-dapp) - Milestone-based freelance escrow with arbiter-resolved disputes, a 39-test Hardhat suite, ethers v6 scripts and a React frontend.
 - [pedrobergamini/flashloaner-contract](https://github.com/pedrobergamini/flashloaner-contract) - Smart contracts that operate arbitrages between Sushiswap and Uniswap.
 - [raineorshine/solidity-by-example](https://github.com/raineorshine/solidity-by-example) - Collection of short yet fully functional contracts that demonstrate language features.
 - [Solidity By Example](https://solidity-by-example.org/) - Introduction to the language with simple examples.
