@@ -99,6 +99,7 @@
 - [crytic/building-secure-contracts](https://github.com/crytic/building-secure-contracts) - Guidelines and training material for writing secure smart contracts.
 - [d-xo/weird-erc20](https://github.com/d-xo/weird-erc20) - Minimal example implementations of ERC20 tokens with surprising/unexpected behaviour.
 - [Ethereum Smart Contract Security Best Practices (Consensys)](https://consensys.github.io/smart-contract-best-practices/) - General security philosophy, known attacks, and sample code.
+- [How to check an audit matches deployed bytecode (defi-due-diligence.com, 2026)](https://defi-due-diligence.com/blog/how-to-check-an-audit-matches-deployed-bytecode/) - Method to confirm that an audit report covers the bytecode deployed onchain, using Sourcify, Etherscan, and the commit named in the report.
 - [OriginProtocol/security](https://github.com/OriginProtocol/security) - Materials related to security: docs, checklists, processes.
 - [Rari-Capital/security-checklist](https://github.com/Rari-Capital/security-checklist) - Opinionated security and code quality checklist for smart contracts.
 - [SecDim](https://secdim.com) - Online edutainment platform with real-world smart contract security content and AppSec games.
