@@ -222,6 +222,8 @@
 - [Uniswap/uniswap-v3-periphery](https://github.com/Uniswap/uniswap-v3-periphery) - Peripheral smart contracts for interacting with Uniswap V3.
 - [Vectorized/solady](https://github.com/Vectorized/solady) - Gas-optimized smart contract snippets.
 - [wbobeirne/eth-balance-checker](https://github.com/wbobeirne/eth-balance-checker) - Smart contract and library pair that allows you to check for multiple ERC20 and Ether balances across multiple addresses in a single RPC call.
+- - [fonecc/erc4337-agent-wallet-guardrails](https://github.com/fonecc/erc4337-agent-wallet-guardrails) - Minimal Foundry reference patterns for ERC-4337 AI agent wallet spending limits and on-chain revocation guardrails.
+  - 
 
 ## Tools
 
