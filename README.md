@@ -232,6 +232,7 @@
 - [ChainBench/OpenChainBench](https://github.com/ChainBench/OpenChainBench) - Continuous benchmarks for RPC provider latency, stale-state probability, and L1/L2 finality across 20+ EVM chains. Useful for infrastructure selection and integration testing.
 - [dapp-scratch](https://github.com/okwme/dapp-scratch) - CLI for generating JavaScript modules from contracts for decentralized apps.
 - [dapphub/dapptools](https://github.com/dapphub/dapptools) - Command-line-friendly tools for blockchain development.
+- [DeFiLlama TVL and Stablecoins MCP](https://github.com/theluckystrike/defillama-tvl-stablecoins-mcp) - Zero-key MCP server for querying live DeFiLlama protocol TVL, chain liquidity, and stablecoin supply.
 - [dethcrypto/ethereum-code-viewer](https://github.com/dethcrypto/ethereum-code-viewer) - View the source of deployed Ethereum contracts in VS Code.
 - [eagr/sol-repl](https://github.com/eagr/sol-repl) - Lightweight, feature-rich REPL for instant feedback.
 - [EthereumStudio](https://github.com/ObsidianLabs/EthereumStudio) - Standalone desktop IDE.
