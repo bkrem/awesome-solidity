@@ -110,6 +110,7 @@
 - [Arbitrary Execution](https://github.com/arbitraryexecution/publications/tree/main/assessments) - Public security audits by the Arbitrary Execution Team.
 - [Code4rena](https://code4rena.com/) - Auditors compete to identify and eliminate high-severity bugs before production.
 - [Consensys Diligence](https://consensys.net/diligence/audits/) - Public security audits by the Consensys Diligence Team.
+- [Guardian](https://guardian.security/portfolio/) - Public security audits by the Guardian Team.
 - [Hacken](https://hacken.io/audits/) - Public security audits by the Hacken Team.
 - [Hackerbane](https://hackerbane.com/reports) - Public security reviews by the Hackerbane Team.
 - [Immunefi](https://immunefi.com/) - Bug bounty platform focused on blockchain and smart contract security.
