@@ -237,6 +237,7 @@
 - [EthereumStudio](https://github.com/ObsidianLabs/EthereumStudio) - Standalone desktop IDE.
 - [foundry-rs/foundry](https://github.com/foundry-rs/foundry) - Blazing fast, portable and modular toolkit for Ethereum application development written in Rust.
 - [Hardhat](https://hardhat.org/) - Development environment to compile, deploy, test, and debug your Ethereum software.
+- [iAfri x402 APIs](https://x402.iafri.com) - Pay-per-call EVM/Base smart contract security, tx guard, OFAC screening, DeFi swap-quote, and on-chain intelligence APIs (74+ endpoints + remote MCP server) billed per request in USDC via x402 v2 & MPP with no API keys.
 - [instant-dapp-ide](https://github.com/dominicwilliams/instant-dapp-ide) - Complete dApp development environment as a Docker image you can run from the command line.
 - [Laika](https://getlaika.app) - Make requests to smart contracts without the hassle of writing a single line of code.
 - [lfglabs-dev/verity](https://github.com/lfglabs-dev/verity) - Lean 4 framework for specifying and proving smart contract properties, with EVM-oriented output.
