@@ -162,6 +162,7 @@
 - [scaffold-eth/scaffold-eth-2](https://github.com/scaffold-eth/scaffold-eth-2) - Forkable Ethereum dev stack for building dApps, with a Next.js frontend, wagmi hooks and reusable web3 components.
 - [tomhirst/solidity-nextjs-starter](https://github.com/tomhirst/solidity-nextjs-starter) - Full-stack dApp starter built with Next.js (React).
 - [transmissions11/foundry-template](https://github.com/transmissions11/foundry-template) - Streamlined template for getting started with Foundry.
+- [Trinity-Cosmic-Oracle/trinity-cosmic-oracle](https://github.com/Trinity-Cosmic-Oracle/trinity-cosmic-oracle) - Foundry starters that use verifiable drand-based randomness on Base and Arbitrum One: raffle, jury selection, tournament seeding and NFT reveal, with tests.
 - [wighawag/template-ethereum-contracts](https://github.com/wighawag/template-ethereum-contracts) - Template to develop smart contracts.
 - [ZumZoom/solidity-template](https://github.com/ZumZoom/solidity-template) - Hardhat template with preconfigured GitHub Actions and Coveralls support.
 
