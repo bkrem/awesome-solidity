@@ -277,6 +277,7 @@
 
 #### Audit
 
+- [ap (Agent Primitives)](https://github.com/xgbtxy/ap) - Zero-dependency pure-Rust CLI and MCP server with cross-contract callgraph, interface-impl resolution, storage R/W, and Checks-Effects-Interactions (CEI) static tracing (`--cross-contract`).
 - [Echidna](https://github.com/crytic/echidna) - Define properties for your smart contract then use fuzzing to catch security bugs.
 - [eth-sri/securify2](https://github.com/eth-sri/securify2) - Tool for analyzing smart contracts for vulnerabilities and insecure coding.
 - [ethereum/sourcify](https://github.com/ethereum/sourcify) - Re-compiler for verifying that bytecode corresponds to specific source code.
