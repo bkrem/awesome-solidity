@@ -283,6 +283,7 @@
 - [Mythril](https://github.com/ConsenSys/mythril) - Security analysis tool for smart contracts.
 - [MythX](https://mythx.io/) - Detect security vulnerabilities in Ethereum smart contracts throughout the development lifecycle.
 - [Pashov Audit Group Skills](https://github.com/pashov/skills) - AI agent skills for security audits, pre-audit threat models and Echidna/Medusa fuzz suites.
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) - Hosted EVM bytecode/EIP-3009 hook and Solana SPL risk audit API via x402 Base USDC and Streamable HTTP MCP.
 - [Slither](https://github.com/crytic/slither) - Static analyzer with support for many common bug types, including visualization tools for security-relevant information.
 
 #### DevOps
