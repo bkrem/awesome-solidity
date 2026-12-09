@@ -346,6 +346,7 @@
 - [Solidity Contract Flattener](https://marketplace.visualstudio.com/items?itemName=tintinweb.vscode-solidity-flattener) - Flatten contracts using `truffle-flattener`.
 - [Solidity Visual Developer](https://marketplace.visualstudio.com/items?itemName=tintinweb.solidity-visual-auditor) - Security-centric syntax and semantic highlighting, detailed class outlines, UML diagram generation, and more.
 - [vscode-solidity](https://github.com/juanfranblanco/vscode-solidity) - Visual Studio Code language support extension.
+- [OLEG x402 Tools](https://x402.fored.id/) - Zero-API-key Base USDC x402 v2 & MCP server with Solidity gas/reentrancy, EIP-1967 proxy, ABI selector, RLP codec, and storage-slot calculators.
 
 ---
 
