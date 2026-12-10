@@ -183,6 +183,7 @@
 - [cryptocurrencyjobs.co](https://cryptocurrencyjobs.co/) - Job board for blockchain and cryptocurrency jobs.
 - [cryptojobslist.com](https://cryptojobslist.com/) - Job board for blockchain and cryptocurrency jobs.
 - [jobsincrypto.net](https://jobsincrypto.net) - Crypto and web3 job board, roles read daily from 540+ companies' own career pages.
+- [onchainpulse.network/jobs](https://www.onchainpulse.network/jobs) - Open roles at Ethereum teams like Uniswap, Optimism, Arbitrum and OpenZeppelin, synced hourly from their own job boards.
 - [web3.career](https://web3.career) - Job board for blockchain and cryptocurrency jobs.
 - [web3vacancy.com](https://web3vacancy.com) - Crypto & Web3 job board for builders and crypto teams.
 
