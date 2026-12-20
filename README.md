@@ -12,6 +12,7 @@
     </a>
     <a href="http://makeapullrequest.com">
       <img alt="pull requests welcome badge" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat">
+      - [Solidity-Guide](https://github.com/fonecc/Solidity-Guide) - 50-lesson hands-on Solidity and Foundry curriculum with runnable forge tests covering ERC-20, Permit, DEX, Flashloan, UUPS Proxy, and bridges.
     </a>
   </p>
 
