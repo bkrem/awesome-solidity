@@ -346,6 +346,7 @@
 - [Solidity Contract Flattener](https://marketplace.visualstudio.com/items?itemName=tintinweb.vscode-solidity-flattener) - Flatten contracts using `truffle-flattener`.
 - [Solidity Visual Developer](https://marketplace.visualstudio.com/items?itemName=tintinweb.solidity-visual-auditor) - Security-centric syntax and semantic highlighting, detailed class outlines, UML diagram generation, and more.
 - [vscode-solidity](https://github.com/juanfranblanco/vscode-solidity) - Visual Studio Code language support extension.
+- [Web3Guard](https://open-vsx.org/extension/minaelham20/web3guard-solidity-key-scanner) - Real-time Solidity security linter, EVM calldata decoder, and private-key/seed leak scanner for VS Code & Cursor.
 
 ---
 
