@@ -173,6 +173,7 @@
 
 #### Practice
 
+- [Find the Bug](https://shield.quillaudits.com/quiz/) - Quiz with ten small contracts and one bug in each. After every answer you see the attack and the fix, and you can run both in Foundry.
 - [OpenZeppelin/damn-vulnerable-defi](https://github.com/OpenZeppelin/damn-vulnerable-defi) - Set of challenges to hack DeFi implementations on Ethereum.
 - [OpenZeppelin/ethernaut](https://github.com/OpenZeppelin/ethernaut) - Web3 wargame played in the Ethereum Virtual Machine. Each level is a smart contract that needs to be 'hacked'.
 - [Solidity-Challenges](https://github.com/passandscore/solidity-challenges) - Offers a wide range of challenges, from language-specific tasks to exploit-focused scenarios. Contributors are welcome to add new challenges.
