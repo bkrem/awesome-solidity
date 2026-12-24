@@ -275,6 +275,8 @@
 - [Tenderly/tenderly-cli](https://github.com/Tenderly/tenderly-cli) - Speed up your development with error stack traces.
 - [tintinweb/solgrep](https://github.com/tintinweb/solgrep) - Scriptable semantic grep utility.
 
+- [ChainLens Web](https://chainlens-web.dlagdhi.workers.dev) - Free EVM calldata decoder (48+ selectors & 4byte lookup) and PUSH-aware bytecode risk inspector across 6 EVM chains, with an open-source MCP server and x402 API console. ([Source](https://github.com/FOBRYN/chainlens-x402-tools))
+
 #### Audit
 
 - [Echidna](https://github.com/crytic/echidna) - Define properties for your smart contract then use fuzzing to catch security bugs.
