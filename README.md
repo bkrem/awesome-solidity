@@ -274,6 +274,7 @@
 - [sc-forks/solidity-coverage](https://github.com/sc-forks/solidity-coverage) - Code coverage tool.
 - [Tenderly/tenderly-cli](https://github.com/Tenderly/tenderly-cli) - Speed up your development with error stack traces.
 - [tintinweb/solgrep](https://github.com/tintinweb/solgrep) - Scriptable semantic grep utility.
+- [XRPC.sh](https://xrpc.sh) - Zero-KYC Ethereum Archive (`debug_*`/`trace_*`) and multi-chain EVM RPC with pre-sign Anti-Drainer simulation, multi-tx bundles, DEX Anti-Honeypot scanner, Anti-MEV relays, and a 21-tool MCP server (`sh.xrpc/mcp`).
 
 #### Audit
 
