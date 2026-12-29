@@ -73,6 +73,7 @@
 - [CryptoZombies](https://cryptozombies.io) - Interactive code school that teaches you to write smart contracts through building your own crypto-collectibles game.
 - [Discover Ethereum & Solidity (ludu.co)](https://www.ludu.co/course/ethereum) - Complete course that walks through building a decentralized Twitter clone using best practices.
 - [ExtropyIO/defi-bot](https://github.com/ExtropyIO/defi-bot) - Tutorial for building DeFi arbitrage bots.
+- [Kovexi](https://kovexi.xyz/) - Free, zero-setup Solidity 0.8.28 and Cancun EVM learning platform featuring interactive storage/ABI visualizers, EVM-graded contract builds, and Uniswap V2/Aave V3 protocol X-Rays.
 - [LearnXInY](https://learnxinyminutes.com/docs/solidity/) - Learn the language in 15 minutes (for experienced developers).
 - [manojpramesh/solidity-cheatsheet](https://github.com/manojpramesh/solidity-cheatsheet) - Cheat sheet and best practices.
 - [nishuzumi/Web3-Enterprise-level-engineering](https://github.com/nishuzumi/Web3-Enterprise-level-engineering) - Web3 Enterprise Engineering Writing Specification Tutorial [Chinese Language - 中文版].
